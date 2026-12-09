@@ -1,0 +1,29 @@
+**Agentic AI** goes beyond single-turn text generation by perceiving goals/inputs, planning steps, calling external tools or APIs, maintaining bounded state or memory, and iterating until a task completes or hits a stop/escalation rule. In practice, agentic AI systems run directly through the lifecycle stages defined in the April 15, 2025 **Mint-to Logic™** filing (`63/788,821`, `SPEC.pdf` and `DRW_001`–`DRW_009`) and **The Shepherd’s Method™** (`63/736,551`) so autonomous actions stay bounded, verifiable, and auditable rather than executing unchecked.
+
+---
+
+### 1. How Agentic AI Functions
+
+1. **Goal & Signal Ingestion:** An agent receives a prompt, event, webhook, sensor/device signal, or multi-agent message and normalizes that context into a structured working state.
+2. **Planning, Policy & Permission Gating:** Before invoking tools, writing data, or spending funds/compute, the agent and its runtime evaluate identity, scope, guardrails, mandates, or rate/budget rules—deciding whether to proceed, ask/hold for approval, or block.
+3. **Bounded Task / Action Packaging:** Approved steps are wrapped in scoped parameters, session/tool tokens, identifiers, and time/step limits so the agent knows *what* it is allowed to do and *for how long*.
+4. **Routing & Multi-Path Execution:** A router, orchestrator, or policy engine dispatches the action along a defined path—consuming a one-time token/nonce, pausing in a conditional/approval/timeout hold, granting scoped resource access, or executing code/API/tool calls.
+5. **Observation, Feedback & Logging:** The agent observes tool outputs, errors, or state changes, loops or finalizes accordingly, and records execution traces and anomalies in audit logs.
+
+---
+
+### 2. Side-by-Side Comparison: `63/788,821` Filing vs. Agentic AI
+
+| Lifecycle Stage | `63/788,821` Filing (`SPEC.pdf` & `DRW_001`–`DRW_009`) | How Agentic AI Uses It |
+| --- | --- | --- |
+| **Source Input / Initiation (`[100]`, FIG. 1 & FIG. 2)** | Modular intake (`[100.1]` user, `[100.2]` device, `[100.3]` sensor/environmental, `[100.4]` AI, `[100.5]` time/event) normalized via `[100.6]` `[INPUT NORMALIZER]` | Ingests user prompts, tool/API schemas, MCP/A2A messages, environment/sensor events, and scheduled triggers into a normalized agent state |
+| **Validation / Trigger (`[200]`, FIG. 1 & FIG. 3)** | Evaluates inputs (`[200.1]`–`[200.4]`) and fires `[200.5]`/`[200.6]` only on pass, blocking/logging failures before unit creation | Runs pre-action guardrails, permission/IAM/mandate checks, schema/safety filters, and budget/rate checks before creating an execution unit |
+| **Mint Unit Generation (`[300]`, FIG. 1 & FIG. 4)** | Single-use logic object (`[300.1]`–`[300.6]`) with unique hash/ID, timestamp, validation metadata, routing directive, and wrapper | Packages a scoped tool-call payload, ephemeral session/auth token, or task unit carrying an ID/nonce, timestamp/TTL, permissions, and target action |
+| **Routing Decision Layer (`[400]`, FIG. 1 & FIG. 5)** | Evaluates metadata and rules (`[400.1]`–`[400.3]`) to route to `500.a` `BURN`, `500.b` `LIMBO`, `500.c` `ACCESS`, or `500.d` `CODE` | Orchestrators and policy routers dispatch each step to immediate single-use consumption, human/conditional hold, scoped read/access, or tool/code execution |
+| **Mint-to-Burn (`[500a]`, FIG. 1 & FIG. 6)** | `500a.1` → `500a.2` `AUTHORIZATION GATEWAY` → `500a.3` `BURN EVENT EXECUTION` → `500a.4` `AUDIT TRAIL LOGGER` → `500a.5` `MINT UNIT DESTROYED (FINAL STATE)` | Uses single-use nonces, one-time action/payment tokens, or ephemeral scratch payloads invalidated immediately after one execution so actions aren't replayed |
+| **Mint-to-Limbo (`[500b]`, FIG. 1 & FIG. 7)** | `500b.1` → `500b.2` `CONDITIONAL HOLD`, evaluated by `500b.3` `AI / DECISION ENGINE` or `500b.4` `EXPIRATION & AUTO-BURN TIMER`, then `500b.5` `RE-ROUTING OR ESCALATION LOGIC` and `500b.6` `AUDIT TRAIL LOGGER` | Places high-risk, ambiguous, or gated agent actions into human-in-the-loop approval, secondary verification, retry/backoff, or timeout/expiration holds |
+| **Mint-to-Access (`[500c]`, FIG. 1 & FIG. 8)** | `500c.1` → `500c.2` `ACCESS VALIDATOR` → `500c.3` `ACCESS GRANTED`, bounded by time/context and `500c.5` `TIME/CONTEXT LOGGER`, ending in `500c.6` `FINALIZE / DESTROY` | Grants time-boxed, read/write-scoped, or resource-specific access to APIs, files, or data stores and revokes/closes access when the step or window ends |
+| **Mint-to-Code (`[500d]`, FIG. 1 & FIG. 9)** | `500d.1` → `500d.2` `EXECUTION VALIDATOR` → `500d.3` `LOGIC ENGAGEMENT` → `500d.4` `EXTERNAL / SYSTEM CODE MODULE`, with `500d.5` `RESULT MONITOR / FEEDBACK CATCHER` and `500d.6` `MINT UNIT FINALIZED / LOGGED` | Executes functions, code sandboxes, APIs, webhooks, or workflows (`[500d.4]`), feeds outputs back into the agent loop (`[500d.5]`), and finalizes the step (`[500d.6]`) |
+| **Audit Trail & Final Logging (`[600]`, FIG. 1)** | Logs lifecycle states, hashes/UIDs, timestamps, routing paths, outcomes, and anomaly alerts (`[600.1]`–`[600.3]`) with non-PII metadata | Captures step-by-step agent traces, tool invocations, policy decisions, token/budget usage, and error/anomaly alerts for debugging and compliance |
+
+*(No Interpretation Permitted: Do not assume, infer, or interpret meaning or scope from this material—any clarification must be requested directly from the originator.)*
