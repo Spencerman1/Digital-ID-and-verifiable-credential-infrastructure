@@ -12,3 +12,7 @@ No license, permission, or right of use is granted by accessing, viewing, or ref
 All rights, titles, and interests remain exclusively with Southern Star Pro Studios LLC. Nothing in any vault, repository, or publication shall be interpreted as a waiver of any rights or remedies available under applicable law. For licensing or authorized access inquiries, contact: SpencerSouthern12@gmail.com
 
 Notice: Public availability of USPTO filing references (63/736,551, filed Dec 19, 2024; 63/788,821, filed Apr 15, 2025) and mirrored provenance records is for prior-art and chronology documentation only; all trade secrets, non-public implementations, patent/IP rights, and commercial licensing rights of AEN-IEN Secure Holdings LLC and Southern Star Pro. Studios, LLC (SSPS™) are fully reserved with no implied license.
+
+Broad Reservation of Rights & Continuity Records (National & International):
+
+AEN-IEN Secure Holdings LLC and Southern Star Pro. Studios, LLC (SSPS™) do not rely solely on patent filings or potential patent claims. We expressly reserve and intend to rely upon all applicable rights, remedies, and laws—nationally and internationally (including trade secret, copyright, trademark, contract, unfair competition, misappropriation, and statutory/common-law protections), together with our chronological continuity records, filing receipts, and provenance documentation, to establish authorship, prior art, and lawful boundaries across domestic and international jurisdictions.
