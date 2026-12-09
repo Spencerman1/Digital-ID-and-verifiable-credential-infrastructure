@@ -18,3 +18,5 @@ Broad Reservation of Rights & Continuity Records (National & International):
 AEN-IEN Secure Holdings LLC and Southern Star Pro. Studios, LLC (SSPS™) do not rely solely on patent filings or potential patent claims. We expressly reserve and intend to rely upon all applicable rights, remedies, and laws—nationally and internationally (including trade secret, copyright, trademark, contract, unfair competition, misappropriation, and statutory/common-law protections), together with our chronological continuity records, filing receipts, and provenance documentation, to establish authorship, prior art, and lawful boundaries across domestic and international jurisdictions.
 
 No Interpretation Permitted: Do not assume, infer, or interpret meaning or scope from this material—any clarification must be requested directly from the originator.
+
+https://github.com/Spencerman1/Mint-to-Logic-Environment-Defined-Mathematics-EDM-.git
