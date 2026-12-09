@@ -20,3 +20,5 @@ AEN-IEN Secure Holdings LLC and Southern Star Pro. Studios, LLC (SSPS™) do not
 No Interpretation Permitted: Do not assume, infer, or interpret meaning or scope from this material—any clarification must be requested directly from the originator.
 
 https://github.com/Spencerman1/Mint-to-Logic-Environment-Defined-Mathematics-EDM-.git
+
+https://github.com/Spencerman1/Forensic-Walkthroughs-of-the-Inflection-Point-Narrative-Round-2.git
