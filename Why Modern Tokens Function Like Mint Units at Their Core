@@ -1,0 +1,21 @@
+Modern tokens—whether LLM inference tokens, agent session/tool tokens, payment/x402 tokens, or identity/credential assertions—operate at their core like **Mint Units** (`[300]` in the April 15, 2025 **Mint-to Logic™** filing, `63/788,821`, `SPEC.pdf` and `DRW_001`–`DRW_009`) because raw data, identity claims, or unverified requests cannot safely pass straight into execution without being packaged, bounded, routed, and accounted for.
+
+### 1. Why Modern Tokens Function Like Mint Units at Their Core
+
+* **Gated Creation Instead of Blind Pass-Through:** In systems that enforce pre-action checks, a token or execution payload isn't just raw user data—it forms after intake (`[100]`) and validation/trigger checks (`[200]`) confirm who/what is acting, under what conditions, and with what authorization.
+* **Self-Contained Metadata & Bounds:** Rather than acting as a bare string or permanent pass, today's tokens carry structured properties—unique IDs/nonces/hashes, timestamps or TTLs/expiration windows, scope/permission metadata, and destination/action context—matching how a Mint Unit (`[300.1]`–`[300.6]`) wraps its ID, timestamp, validation metadata, routing directive, and finalization state.
+* **Policy-Driven Pathing:** Once issued or presented, modern tokens steer requests through distinct operational outcomes—single-use consumption or revocation (`[500a]` Burn), pending/approval/timeout holds (`[500b]` Limbo), time- or scope-limited permissions (`[500c]` Access), or downstream tool/contract/compute execution (`[500d]` Code).
+* **Built-In Accountability:** Because tokens govern real spend, data access, and automated actions, their issuance, routing, consumption/expiration, and anomalies feed directly into audit logs, receipts, and observability trails (`[600]`).
+
+---
+
+### 2. Side-by-Side: `63/788,821` Mint Unit (`[300]`) vs. Modern Tokens Across Layers
+
+| Token Layer Today | What Modern Tokens Carry & Enforce | Alignment with `63/788,821` Mint Unit (`[300]`–`[600]`) |
+| --- | --- | --- |
+| **AI & Agent Session / Tool Tokens** | Scoped tool/API permissions, step/budget limits, expiration windows, and invocation IDs | Packages validated intent/context (`[300]`) for routed execution (`[400]` / `[500b]`–`[500d]`) with trace logging (`[600]`) |
+| **Payment & `x402` / Mandate Tokens** | Signed payment/mandate payloads, nonces/IDs, amounts/caps, and settlement/expiration rules | Acts as a gated, time/use-bounded execution unit (`[300]`, `[500a]`) tied to verification and ledger/receipt logs (`[600]`) |
+| **Identity & Credential Tokens (mDL / Auth)** | Selective claims, issuer/verifier proofs, timestamps/TTLs, and single-use or scoped session bindings | Encapsulates verified attributes (`[200]` → `[300]`) for controlled access/hold/burn paths (`[500a]`–`[500c]`) and non-PII logs (`[600]`) |
+| **LLM Inference Tokens (at Runtime)** | Individual discrete units generated, routed, metered, and bounded by context windows, rate/token caps, and safety/policy gates | Mirrors discrete metered units flowing through controlled compute/routing boundaries and usage/telemetry logs |
+
+*(No Interpretation Permitted: Do not assume, infer, or interpret meaning or scope from this material—any clarification must be requested directly from the originator.)*
