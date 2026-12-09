@@ -22,3 +22,5 @@ No Interpretation Permitted: Do not assume, infer, or interpret meaning or scope
 https://github.com/Spencerman1/Mint-to-Logic-Environment-Defined-Mathematics-EDM-.git
 
 https://github.com/Spencerman1/Forensic-Walkthroughs-of-the-Inflection-Point-Narrative-Round-2.git
+
+https://github.com/Spencerman1/1-USPTO-filing-receipt-vs-Keynote-Drawings-vs-Keynote.git
