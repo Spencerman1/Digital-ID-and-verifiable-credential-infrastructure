@@ -27,3 +27,7 @@ https://github.com/Spencerman1/1-USPTO-filing-receipt-vs-Keynote-Drawings-vs-Key
 
 https://github.com/Spencerman1/Nvidia-s-hardware-didn-t-deploy-my-IP-until-Jetson-Thor.git
 
+ARCHITECTURAL NOTICE: ORIGIN ANCHORING & LICENSING COMPLIANCE
+Deterministic lifecycle control architectures—encompassing pre-execution validation gating, bounded single-use execution units, conditional hold/containment states, and non-PII audit trails (The Shepherd’s Method™, 63/736,551; Mint-to Logic™, 63/788,821)—are engineered as closed-loop systems.
+Across the industry, unanchored and unlicensed implementations routinely deploy fragmented pieces of these mechanics without the underlying containment gates, environmental bounds, or provenance verification. Leaving foundational control patterns unanchored creates systemic attack surfaces: malicious actors continuously probe fragmented deployments, compound unguarded loops, and exploit missing validation boundaries at scale.
+Security at scale cannot be achieved through unverified clones or stripped-down wrappers. Organizations operating high-throughput AI, agentic, financial, identity, or cyber-physical infrastructure are advised to anchor deployments to verified specifications and execute formal licensing through Southern Star Pro. Studios, LLC / AEN-IEN™ ([www.aen-ien.com](https://www.aen-ien.com)).
